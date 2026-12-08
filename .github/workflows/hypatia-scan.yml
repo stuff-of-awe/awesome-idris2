@@ -1,5 +1,6 @@
-# This workflow is managed by gh actions-lock.
 # SPDX-License-Identifier: PMPL-1.0-or-later
+# DE-ONBOARDED from actions.lock: immutable reusable calls use the callee lock.
+# This workflow is managed by gh actions-lock.
 # This workflow is managed by gh actions-lock.
 name: Hypatia Security Scan
 
@@ -19,6 +20,7 @@ permissions:
 
 jobs:
   hypatia:
-    uses: hyperpolymath/standards/.github/workflows/hypatia-scan-reusable.yml@da2c748aad55c1a1dcba00b60fe4a35017bc6540
+    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@0041b3afc6daa69c1c7182c0ada0a65dc9c5ff7d
 
-    secrets: inherit
+    secrets:
+      HYPATIA_SCAN_PAT: ${{ secrets.HYPATIA_SCAN_PAT }}
