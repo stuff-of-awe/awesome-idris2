@@ -12,7 +12,7 @@ workflows:
         - 'haskell-actions/setup@v2.12.1'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee'
+        - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
     '.github/workflows/governance.yml': []
     '.github/workflows/hypatia-scan.yml': []
     '.github/workflows/label-triage.yml': []
@@ -30,7 +30,7 @@ workflows:
     '.github/workflows/secret-scanner.yml':
         - 'actions/checkout@v7.0.1'
         - 'gitleaks/gitleaks-action@v3.0.0'
-        - 'trufflesecurity/trufflehog@v3.99.3'
+        - 'trufflesecurity/trufflehog@v3.100.1'
     '.github/workflows/security-policy.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -71,9 +71,9 @@ dependencies:
         commit: 'sha1-51f63319f592f97930c73d9c46184d20bd206393'
         owner_id: 26415196
         repo_id: 297874902
-    'github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee':
-        ref: 'v4.39.0'
-        commit: 'sha1-6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee'
+    'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934':
+        ref: 'v4.39.5'
+        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
     'gitleaks/gitleaks-action@v3.0.0':
@@ -86,8 +86,8 @@ dependencies:
         commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
         owner_id: 75048950
         repo_id: 623796603
-    'trufflesecurity/trufflehog@v3.99.3':
-        ref: 'v3.99.3'
-        commit: 'sha1-e63326d6545de8f425d93ce24078c6e68d83f70e'
+    'trufflesecurity/trufflehog@v3.100.1':
+        ref: 'v3.100.1'
+        commit: 'sha1-4ef51f69ca6347aaa76a5e64a87eac9c0c909f71'
         owner_id: 79229934
         repo_id: 77726177
